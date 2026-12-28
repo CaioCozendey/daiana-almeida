@@ -1,0 +1,1 @@
+Coloque aqui a foto (ex.: daiana.jpg) e informe o nome em src/dados.js.
